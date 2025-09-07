@@ -83,3 +83,14 @@ python detect_vid.py
   Increase the confidence or NMS threshold.
 
 ---
+
+## Note
+
+This repository does **not** include:
+- The dataset (`data/` folder)
+- Trained model weights (`.pth`, `.onnx`)
+- Output results (`results/` folder)
+
+To use this project:
+- Download or prepare your own dataset in `data/`
+- Train the model or download a pretrained `.pth`/`.onnx` file and place it in the project directory
